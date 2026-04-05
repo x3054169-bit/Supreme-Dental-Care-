@@ -1,0 +1,7 @@
+{
+  "name": "Supreme Dental Care & Implant Centre | Best Dentist in Indore",
+  "description": "Supreme Dental Care & Implant Centre offers premium dental care in Indore. Specialized in root canal treatment, implants, and general dentistry by Dr. Yashee.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
